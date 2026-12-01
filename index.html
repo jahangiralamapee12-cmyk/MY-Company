@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>সবুজ ক্ষেত অ্যাগ্রো কেয়ার | ফসল বাঁচান, ফলন বাড়ান</title>
+<meta name="description" content="ধান, সবজি ও ফলের পোকা-রোগ দমনে নির্ভরযোগ্য কীটনাশক। সঠিক পরামর্শ, সঠিক পণ্য।">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --green:#1d4a2a; --leaf:#3f8f4a; --mint:#e3efdb; --paper:#f8f9f3;
+  --gold:#f0b429; --soil:#2e2118; --ink:#1c2a20; --muted:#5a6a5e;
+  --r:14px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:"Hind Siliguri","Noto Sans Bengali","Kalpurush",sans-serif;color:var(--ink);background:var(--paper);line-height:1.7;font-size:17px}
+a{color:inherit}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+
+/* header */
+header{position:sticky;top:0;z-index:20;background:var(--green);color:#fff}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:62px}
+.logo{font-weight:700;font-size:1.15rem;text-decoration:none;display:flex;align-items:center;gap:8px}
+.logo svg{width:26px;height:26px}
+nav a{text-decoration:none;margin-left:20px;font-size:.95rem;opacity:.9}
+nav a:hover{opacity:1;color:var(--gold)}
+@media(max-width:700px){nav a:not(.btn-sm){display:none}}
+.btn-sm{background:var(--gold);color:var(--soil);padding:6px 14px;border-radius:99px;font-weight:600}
+
+/* hero */
+.hero{background:var(--green);color:#fff;position:relative;overflow:hidden;padding:64px 0 96px}
+.hero::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:70px;background:var(--paper);clip-path:polygon(0 100%,0 55%,8% 40%,16% 55%,24% 38%,32% 55%,40% 36%,48% 55%,56% 40%,64% 55%,72% 36%,80% 55%,88% 40%,96% 55%,100% 45%,100% 100%)}
+.hero .wrap{display:grid;grid-template-columns:1.2fr .8fr;gap:40px;align-items:center}
+@media(max-width:800px){.hero .wrap{grid-template-columns:1fr}.hero{padding:44px 0 90px}}
+.hero h1{font-size:clamp(2.1rem,6vw,3.5rem);line-height:1.25;font-weight:700}
+.hero h1 span{color:var(--gold)}
+.hero p{margin:18px 0 28px;max-width:34em;opacity:.92;font-size:1.1rem}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-block;padding:13px 26px;border-radius:99px;font-weight:600;text-decoration:none;font-size:1rem;border:2px solid transparent;transition:transform .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn.gold{background:var(--gold);color:var(--soil)}
+.btn.line{border-color:rgba(255,255,255,.6);color:#fff}
+.panel{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.2);border-radius:var(--r);padding:22px}
+.panel h2{font-size:1.05rem;margin-bottom:10px;color:var(--gold)}
+.panel li{list-style:none;padding:8px 0;border-bottom:1px solid rgba(255,255,255,.15);display:flex;justify-content:space-between;gap:10px}
+.panel li:last-child{border:0}
+.panel b{font-weight:600}
+
+/* sections */
+section{padding:72px 0}
+h2.title{font-size:clamp(1.6rem,4vw,2.3rem);line-height:1.3;color:var(--green);margin-bottom:10px}
+.lead{color:var(--muted);max-width:38em;margin-bottom:36px}
+
+/* products */
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px}
+.card{background:#fff;border:1px solid #dfe6d8;border-radius:var(--r);padding:24px;display:flex;flex-direction:column}
+.card .tag{align-self:flex-start;background:var(--mint);color:var(--green);font-size:.85rem;font-weight:600;padding:2px 12px;border-radius:99px;margin-bottom:12px}
+.card h3{font-size:1.25rem;margin-bottom:6px}
+.card p{color:var(--muted);font-size:.96rem;flex:1}
+.card a{margin-top:16px;font-weight:600;color:var(--leaf);text-decoration:none}
+.card a:hover{text-decoration:underline}
+.card:nth-child(3n+2){background:var(--mint);border-color:#cfe0c5}
+.card:nth-child(3n+2) .tag{background:#fff}
+
+/* why */
+.why{background:var(--soil);color:#fff}
+.why h2.title{color:#fff}
+.why .lead{color:#d9cfc6}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:20px;margin-bottom:44px}
+.stat{border-left:4px solid var(--gold);padding-left:14px}
+.stat b{display:block;font-size:2.2rem;line-height:1.1;color:var(--gold)}
+.reasons{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:28px}
+.reasons h3{font-size:1.1rem;margin-bottom:4px}
+.reasons p{color:#d9cfc6;font-size:.96rem}
+
+/* safety */
+.safety .box{display:grid;grid-template-columns:1fr 1fr;gap:36px;background:#fff;border:2px solid var(--gold);border-radius:var(--r);padding:32px}
+@media(max-width:760px){.safety .box{grid-template-columns:1fr;padding:22px}}
+.safety ul{padding-left:1.2em}
+.safety li{margin-bottom:8px}
+
+/* contact */
+.contact{background:var(--mint)}
+.cwrap{display:grid;grid-template-columns:1fr 1fr;gap:40px}
+@media(max-width:760px){.cwrap{grid-template-columns:1fr}}
+.info p{margin-bottom:14px}
+.info b{display:block;color:var(--green)}
+form{background:#fff;padding:26px;border-radius:var(--r);display:grid;gap:14px}
+label{font-weight:600;font-size:.95rem;display:grid;gap:4px}
+input,textarea{font:inherit;padding:11px 12px;border:1.5px solid #c5d3bd;border-radius:10px;background:var(--paper)}
+input:focus,textarea:focus{outline:3px solid var(--gold);border-color:var(--leaf)}
+form button{font:inherit;border:0;cursor:pointer;background:var(--green);color:#fff;padding:13px;border-radius:99px;font-weight:600}
+form button:hover{background:var(--leaf)}
+
+footer{background:var(--green);color:#cfe0c5;padding:28px 0;font-size:.9rem;text-align:center}
+footer p+p{margin-top:6px;opacity:.8}
+
+/* floating call */
+.float{position:fixed;right:16px;bottom:16px;z-index:30;background:#25a244;color:#fff;text-decoration:none;font-weight:600;padding:12px 18px;border-radius:99px;box-shadow:0 6px 18px rgba(0,0,0,.25)}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <a class="logo" href="#top">
+      <svg viewBox="0 0 24 24" fill="none" stroke="#f0b429" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22V10"/><path d="M12 10C12 6 9 3 4 3c0 5 3 7 8 7z"/><path d="M12 14c0-3 2-6 8-6 0 5-3 7-8 6z"/></svg>
+      সবুজ ক্ষেত অ্যাগ্রো কেয়ার
+    </a>
+    <nav>
+      <a href="#products">পণ্য</a>
+      <a href="#why">কেন আমরা</a>
+      <a href="#safety">নিরাপদ ব্যবহার</a>
+      <a class="btn-sm" href="#contact">যোগাযোগ</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+<div class="hero">
+  <div class="wrap">
+    <div>
+      <h1>ফসল বাঁচান,<br><span>ফলন বাড়ান</span></h1>
+      <p>ধান, সবজি ও ফলের পোকা-রোগ দমনে কৃষি বিশেষজ্ঞদের পরামর্শে তৈরি নির্ভরযোগ্য কীটনাশক। মাঠে সঠিক পণ্য, সঠিক সময়ে, সঠিক মাত্রায়।</p>
+      <div class="cta">
+        <a class="btn gold" href="#products">পণ্য দেখুন</a>
+        <a class="btn line" href="tel:+8801XXXXXXXXX">এখনই কল করুন</a>
+      </div>
+    </div>
+    <div class="panel">
+      <h2>এই মৌসুমে কোন ফসলে সমস্যা?</h2>
+      <ul>
+        <li><b>ধান</b><span>মাজরা, বাদামি গাছফড়িং</span></li>
+        <li><b>সবজি</b><span>ফল ছিদ্রকারী, জাব পোকা</span></li>
+        <li><b>আম ও লিচু</b><span>হপার, মাকড়</span></li>
+        <li><b>আলু ও টমেটো</b><span>নাবি ধসা, পাতা মোড়ানো</span></li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<section id="products">
+  <div class="wrap">
+    <h2 class="title">আমাদের পণ্যসমূহ</h2>
+    <p class="lead">ফসল ও পোকার ধরন অনুযায়ী আলাদা পণ্য। আপনার সমস্যা অনুযায়ী পণ্য বেছে নিন, না বুঝলে আমাদের কৃষি পরামর্শককে ফোন করুন।</p>
+    <div class="grid">
+      <article class="card"><span class="tag">ধান</span><h3>ধানরক্ষা ইসি</h3><p>মাজরা ও পাতা মোড়ানো পোকা দমনে কার্যকর। কুশি ও থোড় অবস্থায় ব্যবহারযোগ্য।</p><a href="#contact">দাম ও প্যাকেজ জানুন</a></article>
+      <article class="card"><span class="tag">সবজি</span><h3>সবজি শিল্ড এসসি</h3><p>বেগুন, টমেটো ও কচুতে ফল ও ডগা ছিদ্রকারী পোকা প্রতিরোধে।</p><a href="#contact">দাম ও প্যাকেজ জানুন</a></article>
+      <article class="card"><span class="tag">ফল</span><h3>ফলরক্ষা ডব্লিউপি</h3><p>আম, লিচু ও পেয়ারার হপার, মাছি ও মাকড় নিয়ন্ত্রণে।</p><a href="#contact">দাম ও প্যাকেজ জানুন</a></article>
+      <article class="card"><span class="tag">ছত্রাকনাশক</span><h3>ধসা-গার্ড</h3><p>আলু ও টমেটোর নাবি ধসা, পাতা দাগ রোগ থেকে সুরক্ষা।</p><a href="#contact">দাম ও প্যাকেজ জানুন</a></article>
+      <article class="card"><span class="tag">আগাছানাশক</span><h3>মাঠ-পরিষ্কার</h3><p>ধান ও গমের জমিতে বাছাইকৃত আগাছা দমনে।</p><a href="#contact">দাম ও প্যাকেজ জানুন</a></article>
+      <article class="card"><span class="tag">মাকড়নাশক</span><h3>মাইট-ফ্রি</h3><p>চা, শসা ও সবজির লাল মাকড় ও সাদা মাছি নিয়ন্ত্রণে।</p><a href="#contact">দাম ও প্যাকেজ জানুন</a></article>
+    </div>
+  </div>
+</section>
+
+<section class="why" id="why">
+  <div class="wrap">
+    <h2 class="title">কৃষকের আস্থা আমাদের পুঁজি</h2>
+    <p class="lead">প্রতিটি ব্যাচ মান পরীক্ষা করে বাজারে আসে। নিচের সংখ্যাগুলো আপনার কোম্পানির আসল তথ্য দিয়ে বদলে নিন।</p>
+    <div class="stats">
+      <div class="stat"><b>১৫+</b>বছরের অভিজ্ঞতা</div>
+      <div class="stat"><b>৫০০+</b>অনুমোদিত ডিলার</div>
+      <div class="stat"><b>৬৪</b>জেলায় সেবা</div>
+      <div class="stat"><b>২৪/৭</b>ফোনে পরামর্শ</div>
+    </div>
+    <div class="reasons">
+      <div><h3>মান নিশ্চিত</h3><p>অনুমোদিত উপাদান ও ব্যাচ-ভিত্তিক মান যাচাই।</p></div>
+      <div><h3>মাঠ পর্যায়ের পরামর্শ</h3><p>আমাদের কৃষিবিদ সরাসরি আপনার জমির সমস্যা শোনেন।</p></div>
+      <div><h3>সহজলভ্য</h3><p>আপনার এলাকার ডিলারের কাছেই পাবেন আমাদের পণ্য।</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="safety" id="safety">
+  <div class="wrap">
+    <div class="box">
+      <div>
+        <h2 class="title">নিরাপদে ব্যবহার করুন</h2>
+        <p class="lead" style="margin:0">কীটনাশক সঠিকভাবে ব্যবহার করলে ফসল ও আপনার পরিবার দুটোই নিরাপদ থাকে।</p>
+      </div>
+      <ul>
+        <li>ব্যবহারের আগে লেবেল ও নির্দেশনা ভালো করে পড়ুন।</li>
+        <li>মাস্ক, গ্লাভস ও লম্বা কাপড় পরে স্প্রে করুন।</li>
+        <li>বাতাসের অনুকূলে স্প্রে করুন, বৃষ্টির আগে নয়।</li>
+        <li>খালি পাত্র পুকুর বা খালে ফেলবেন না, মাটিতে পুঁতে ফেলুন।</li>
+        <li>শিশু ও খাদ্য থেকে দূরে তালাবদ্ধ রাখুন।</li>
+        <li>স্প্রের পর নির্ধারিত অপেক্ষার সময় মেনে ফসল তুলুন।</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap cwrap">
+    <div class="info">
+      <h2 class="title">যোগাযোগ করুন</h2>
+      <p class="lead">পণ্যের দাম, ডিলারশিপ বা ফসলের সমস্যা নিয়ে জানতে ফর্মটি পূরণ করুন বা সরাসরি ফোন করুন।</p>
+      <p><b>ফোন / হোয়াটসঅ্যাপ</b>০১XXX-XXXXXX</p>
+      <p><b>ইমেইল</b>info@yourcompany.com</p>
+      <p><b>ঠিকানা</b>আপনার অফিসের ঠিকানা, শহর, বাংলাদেশ</p>
+      <p><b>খোলা থাকে</b>শনি–বৃহস্পতি, সকাল ৯টা – সন্ধ্যা ৬টা</p>
+    </div>
+    <form id="f">
+      <label>আপনার নাম<input name="name" required></label>
+      <label>মোবাইল নম্বর<input name="phone" type="tel" required></label>
+      <label>কোন ফসল ও কী সমস্যা?<textarea name="msg" rows="4"></textarea></label>
+      <button type="submit">হোয়াটসঅ্যাপে পাঠান</button>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>© ২০২৬ সবুজ ক্ষেত অ্যাগ্রো কেয়ার। সর্বস্বত্ব সংরক্ষিত।</p>
+    <p>সতর্কতা: কীটনাশক বিষাক্ত। শুধু লেবেলের নির্দেশনা অনুযায়ী ব্যবহার করুন।</p>
+  </div>
+</footer>
+
+<a class="float" href="tel:+8801XXXXXXXXX" aria-label="ফোন করুন">📞 কল করুন</a>
+
+<script>
+// WhatsApp number: country code সহ, + ছাড়া (যেমন 8801712345678)
+var WA = "8801XXXXXXXXX";
+document.getElementById("f").addEventListener("submit", function(e){
+  e.preventDefault();
+  var d = new FormData(e.target);
+  var t = "নাম: " + d.get("name") + "\nমোবাইল: " + d.get("phone") + "\nবিবরণ: " + d.get("msg");
+  window.open("https://wa.me/" + WA + "?text=" + encodeURIComponent(t), "_blank");
+});
+</script>
+</body>
+</html>
